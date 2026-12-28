@@ -2,28 +2,28 @@
 class Tandem < Formula
   desc "Zero-downtime Docker Compose deployments on a single server"
   homepage "https://github.com/hhenggg/tandem"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/hhenggg/tandem/releases/download/v0.1.0/tandem_0.1.0_darwin_arm64.tar.gz"
-      sha256 "d942ffbb9e917197945ba5232da6f2c402b39f0083deb1841ead4ae1a7958f02"
+      url "https://github.com/hhenggg/tandem/releases/download/v0.2.0/tandem_0.2.0_darwin_arm64.tar.gz"
+      sha256 "3273b41a6afc7eddf8bf7f26408f2b3c8acd6f6bf92fd20e2d13ec2ad2aee59b"
     end
     on_intel do
-      url "https://github.com/hhenggg/tandem/releases/download/v0.1.0/tandem_0.1.0_darwin_amd64.tar.gz"
-      sha256 "a14116891df0f30281f2e3a7ed53c910eb38ce62cc4338cfa4ce2aa47087fb00"
+      url "https://github.com/hhenggg/tandem/releases/download/v0.2.0/tandem_0.2.0_darwin_amd64.tar.gz"
+      sha256 "c1799627ad1526c7e9741f850f794fd9eb85be56d4f562a29487023298c15651"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hhenggg/tandem/releases/download/v0.1.0/tandem_0.1.0_linux_arm64.tar.gz"
-      sha256 "e5bdee6766d8158b45f7813fca38066d3a8d706d98e6ee3dd7c177850b692463"
+      url "https://github.com/hhenggg/tandem/releases/download/v0.2.0/tandem_0.2.0_linux_arm64.tar.gz"
+      sha256 "870916f695bda9476dea2d886200aa21a19a19f4d81ed88e17a2872ffff79ce6"
     end
     on_intel do
-      url "https://github.com/hhenggg/tandem/releases/download/v0.1.0/tandem_0.1.0_linux_amd64.tar.gz"
-      sha256 "8fffb4a1fd5c4ddd23434501531ff4735a2698b47be2b3191517d57539befe62"
+      url "https://github.com/hhenggg/tandem/releases/download/v0.2.0/tandem_0.2.0_linux_amd64.tar.gz"
+      sha256 "b3bc0ac9f390ea8e5d835534e78c4262c12b8a2f3e18b8dd5cc0de4af0f8a70e"
     end
   end
 
